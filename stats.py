@@ -5,7 +5,6 @@ def get_book_text(filepath):
 
 def get_word_count(book):
     count = len(book.split())
-    #print(f"Found {count} total words")
     return count
     
 
